@@ -1,0 +1,78 @@
+NAWARA | إعلان "حلم العطر" | النسخة 3: تثبيت الإزازة (Bottle lock)
+================================================================
+المشكلة: في المقاطع اللي اتولّدت، البنت ماسكة إزازة عامة مش إزازة العطر اللي بنعلن عنه.
+الحل: كل مشهد فيه إزازة لازم يتولّد بصورة العطر الحقيقية كـ reference جنب صورة البنت.
+
+إزاي تشتغل (Veo 'Ingredients to video' أو Kling Elements أو Runway References):
+1. ارفع صورة البنت (برومبت رقم 0) + صورة العطر الحقيقية من فولدر Nawara_perfume_images (01 لـ 10).
+2. الصق البرومبت بتاع المشهد. جملة التثبيت (BOTTLE LOCK) موجودة في كل برومبت، ماتشيلهاش.
+3. راجع الإزازة في أول مقطع: لو شكلها مختلف عن الصورة، أعد التوليد. الإزايز المعقدة (Fame بالذات) محتاجة غالباً أكتر من محاولة.
+4. بعد التوليد ابعتلي المقاطع بأسمائها (S1..S4 وR1..R9 وS13) وأنا أركّبها.
+
+ترتيب الإزايز في الإعلان: S1 لـ S4 = Fame (عشان الحلم الأول D1 بتاعها). كل مشهد رجوع Ri بيبدأ والبنت ماسكة إزازة الحلم اللي خلص (i)، وبيخلص وهي بترش إزازة الحلم الجاي (i+1). S13 في الآخر = Olympea Legend.
+
+جملة التثبيت (تتحط في آخر كل برومبت فيه إزازة، بعد ما تغيّر الوصف):
+BOTTLE LOCK: the perfume bottle must be an exact replica of the reference product photo, same shape, colors, proportions and cap, no extra labels, no redesign, same size in every frame, no logos or readable text added.
+
+----------------------------------------------------------------
+وصف كل إزازة (للبرومبت)
+----------------------------------------------------------------
+01 | Paco Rabanne Fame: a chrome and gold humanoid robot-shaped perfume bottle: black visor head, silver scale-armor torso studded with gold dots, gold legs
+02 | Laverne Blue Elixir: a deep-blue glass perfume bottle with a round blue cap and a small embossed emblem on the front
+03 | Laverne Sense Forever: a small blush-peach glass perfume bottle with a round white cap, from a cream handbag-shaped gift box
+04 | Laverne Blue Bakhur: a teal frosted-glass cylindrical perfume bottle with a dark round cap
+05 | Arabiyat Prestige Marwa: a faceted silver crystal-shaped perfume bottle like a polished geometric gem
+06 | Mugler Alien Eau Extraordinaire: a translucent pale-yellow rounded perfume bottle topped with a golden pointed crown-shaped cap
+07 | Asdaaf Ameerat Al Arab Prive Rose: a rectangular pastel-pink perfume bottle with a rose-gold ornate cap and an engraved label
+08 | Lattafa Ameerat Al Arab: a rectangular deep-burgundy velvet perfume bottle with an ornate gold cap and a gold engraved plaque
+09 | Amouage Guidance 46: a small square coral-orange glass perfume bottle with a beige rounded cap
+10 | Paco Rabanne Olympea Legend: a round coral-pink glass perfume bottle with rose-gold winged shoulders
+
+----------------------------------------------------------------
+المشاهد اللي بتتغيّر
+----------------------------------------------------------------
+
+S1 | دخول المحل (2.5 ث)
+Same young woman from the girl reference image walks slowly into a luxury perfume boutique, warm golden shelves full of perfume bottles on both sides, soft spotlights, polished floor reflections. Camera slowly dollies backward in front of her. She looks around with curiosity and a soft smile. Cinematic, photorealistic, warm tones, vertical 9:16, no text, no logos. (لا إزايز في إيدها هنا.)
+
+S2 | بتتفرج على البرفانات (2 ث) | نفس برومبت v2 (مفيهوش إزازة في إيدها).
+
+S3 | بتمسك Fame وترشه (2.5 ث)
+Extreme close-up of the same woman's hand lifting a chrome and gold humanoid robot-shaped perfume bottle: black visor head, silver scale-armor torso studded with gold dots, gold legs (Paco Rabanne Fame, exactly as in the product reference photo) from a gold shelf and spraying it onto her wrist, a fine glowing mist sparkles in the spotlight in slow motion. Shallow depth of field, cinematic macro shot, photorealistic, vertical 9:16, no text, no logos. BOTTLE LOCK.
+
+S4 | بتشمه وتغمض عينيها (2 ث)
+Close-up portrait of the same young woman holding a chrome and gold humanoid robot-shaped perfume bottle: black visor head, silver scale-armor torso studded with gold dots, gold legs (Paco Rabanne Fame, exactly as the reference) near her face, raising her wrist to her nose, inhaling, slowly closing her eyes with a peaceful dreamy smile, soft golden glow and floating particles surround her, the boutique blurs into light. Slow push-in, photorealistic, vertical 9:16, no text, no logos. BOTTLE LOCK.
+
+D1 | الحلم الأول: نفس برومبت v2 (البنت من غير إزازة).
+
+R1 | رجوع بعد حلم Paco Rabanne Fame وأخذ Laverne Blue Elixir (حوالي 5 ث)
+The same young woman in the luxury perfume boutique slowly opens her eyes, a few golden particles and white jasmine petals floating around her. She smiles warmly holding a chrome and gold humanoid robot-shaped perfume bottle: black visor head, silver scale-armor torso studded with gold dots, gold legs (Paco Rabanne Fame, exactly as in reference photo A) close to her chest, then places it back on the shelf. She then turns to the RIGHT, reaches with her right hand to a golden shelf on the right wall and takes a deep-blue glass perfume bottle with a round blue cap and a small embossed emblem on the front (Laverne Blue Elixir, exactly as in reference photo B), sprays it on her wrist, lifts the wrist to her nose, inhales and slowly closes her eyes with a dreamy smile. The camera movement follows the direction of her action. Warm golden light, shallow depth of field, photorealistic, cinematic, vertical 9:16, no text, no logos. BOTTLE LOCK for both bottles. (ارفع صورتين كـ reference: A للإزازة اللي بتحطها، B للإزازة الجديدة.)
+
+R2 | رجوع بعد حلم Laverne Blue Elixir وأخذ Laverne Sense Forever (حوالي 5 ث)
+The same young woman in the luxury perfume boutique slowly opens her eyes, a few golden particles and white jasmine petals floating around her. She smiles warmly holding a deep-blue glass perfume bottle with a round blue cap and a small embossed emblem on the front (Laverne Blue Elixir, exactly as in reference photo A) close to her chest, then places it back on the shelf. She then turns to the LEFT, reaches with her left hand to a golden shelf on the left wall and takes a small blush-peach glass perfume bottle with a round white cap, from a cream handbag-shaped gift box (Laverne Sense Forever, exactly as in reference photo B), sprays it on her wrist, lifts the wrist to her nose, inhales and slowly closes her eyes with a dreamy smile. The camera movement follows the direction of her action. Warm golden light, shallow depth of field, photorealistic, cinematic, vertical 9:16, no text, no logos. BOTTLE LOCK for both bottles. (ارفع صورتين كـ reference: A للإزازة اللي بتحطها، B للإزازة الجديدة.)
+
+R3 | رجوع بعد حلم Laverne Sense Forever وأخذ Laverne Blue Bakhur (حوالي 5 ث)
+The same young woman in the luxury perfume boutique slowly opens her eyes, a few golden particles and white jasmine petals floating around her. She smiles warmly holding a small blush-peach glass perfume bottle with a round white cap, from a cream handbag-shaped gift box (Laverne Sense Forever, exactly as in reference photo A) close to her chest, then places it back on the shelf. She then walks toward the camera to a central glass display table at the FRONT of the boutique and takes a teal frosted-glass cylindrical perfume bottle with a dark round cap (Laverne Blue Bakhur, exactly as in reference photo B), sprays it on her wrist, lifts the wrist to her nose, inhales and slowly closes her eyes with a dreamy smile. The camera movement follows the direction of her action. Warm golden light, shallow depth of field, photorealistic, cinematic, vertical 9:16, no text, no logos. BOTTLE LOCK for both bottles. (ارفع صورتين كـ reference: A للإزازة اللي بتحطها، B للإزازة الجديدة.)
+
+R4 | رجوع بعد حلم Laverne Blue Bakhur وأخذ Arabiyat Prestige Marwa (حوالي 5 ث)
+The same young woman in the luxury perfume boutique slowly opens her eyes, a few golden particles and white jasmine petals floating around her. She smiles warmly holding a teal frosted-glass cylindrical perfume bottle with a dark round cap (Laverne Blue Bakhur, exactly as in reference photo A) close to her chest, then places it back on the shelf. She then turns around and walks BACK deeper into the long boutique to the glowing golden shelves at the far end and takes a faceted silver crystal-shaped perfume bottle like a polished geometric gem (Arabiyat Prestige Marwa, exactly as in reference photo B), sprays it on her wrist, lifts the wrist to her nose, inhales and slowly closes her eyes with a dreamy smile. The camera movement follows the direction of her action. Warm golden light, shallow depth of field, photorealistic, cinematic, vertical 9:16, no text, no logos. BOTTLE LOCK for both bottles. (ارفع صورتين كـ reference: A للإزازة اللي بتحطها، B للإزازة الجديدة.)
+
+R5 | رجوع بعد حلم Arabiyat Prestige Marwa وأخذ Mugler Alien Eau Extraordinaire (حوالي 5 ث)
+The same young woman in the luxury perfume boutique slowly opens her eyes, a few golden particles and white jasmine petals floating around her. She smiles warmly holding a faceted silver crystal-shaped perfume bottle like a polished geometric gem (Arabiyat Prestige Marwa, exactly as in reference photo A) close to her chest, then places it back on the shelf. She then looks UP, rises on tiptoe and reaches up to a high golden shelf and takes a translucent pale-yellow rounded perfume bottle topped with a golden pointed crown-shaped cap (Mugler Alien Eau Extraordinaire, exactly as in reference photo B), sprays it on her wrist, lifts the wrist to her nose, inhales and slowly closes her eyes with a dreamy smile. The camera movement follows the direction of her action. Warm golden light, shallow depth of field, photorealistic, cinematic, vertical 9:16, no text, no logos. BOTTLE LOCK for both bottles. (ارفع صورتين كـ reference: A للإزازة اللي بتحطها، B للإزازة الجديدة.)
+
+R6 | رجوع بعد حلم Mugler Alien Eau Extraordinaire وأخذ Asdaaf Ameerat Al Arab Prive Rose (حوالي 5 ث)
+The same young woman in the luxury perfume boutique slowly opens her eyes, a few golden particles and white jasmine petals floating around her. She smiles warmly holding a translucent pale-yellow rounded perfume bottle topped with a golden pointed crown-shaped cap (Mugler Alien Eau Extraordinaire, exactly as in reference photo A) close to her chest, then places it back on the shelf. She then crouches in front of a LOW golden shelf near the floor and then stands back up and takes a rectangular pastel-pink perfume bottle with a rose-gold ornate cap and an engraved label (Asdaaf Ameerat Al Arab Prive Rose, exactly as in reference photo B), sprays it on her wrist, lifts the wrist to her nose, inhales and slowly closes her eyes with a dreamy smile. The camera movement follows the direction of her action. Warm golden light, shallow depth of field, photorealistic, cinematic, vertical 9:16, no text, no logos. BOTTLE LOCK for both bottles. (ارفع صورتين كـ reference: A للإزازة اللي بتحطها، B للإزازة الجديدة.)
+
+R7 | رجوع بعد حلم Asdaaf Ameerat Al Arab Prive Rose وأخذ Lattafa Ameerat Al Arab (حوالي 5 ث)
+The same young woman in the luxury perfume boutique slowly opens her eyes, a few golden particles and white jasmine petals floating around her. She smiles warmly holding a rectangular pastel-pink perfume bottle with a rose-gold ornate cap and an engraved label (Asdaaf Ameerat Al Arab Prive Rose, exactly as in reference photo A) close to her chest, then places it back on the shelf. She then slides open the door of a tall glass display cabinet with golden frames and takes a rectangular deep-burgundy velvet perfume bottle with an ornate gold cap and a gold engraved plaque (Lattafa Ameerat Al Arab, exactly as in reference photo B), sprays it on her wrist, lifts the wrist to her nose, inhales and slowly closes her eyes with a dreamy smile. The camera movement follows the direction of her action. Warm golden light, shallow depth of field, photorealistic, cinematic, vertical 9:16, no text, no logos. BOTTLE LOCK for both bottles. (ارفع صورتين كـ reference: A للإزازة اللي بتحطها، B للإزازة الجديدة.)
+
+R8 | رجوع بعد حلم Lattafa Ameerat Al Arab وأخذ Amouage Guidance 46 (حوالي 5 ث)
+The same young woman in the luxury perfume boutique slowly opens her eyes, a few golden particles and white jasmine petals floating around her. She smiles warmly holding a rectangular deep-burgundy velvet perfume bottle with an ornate gold cap and a gold engraved plaque (Lattafa Ameerat Al Arab, exactly as in reference photo A) close to her chest, then places it back on the shelf. She then holds a bottle in each hand, one taken from the right shelf and one from the left shelf, and chooses by smelling right then left and takes a small square coral-orange glass perfume bottle with a beige rounded cap (Amouage Guidance 46, exactly as in reference photo B), sprays it on her wrist, lifts the wrist to her nose, inhales and slowly closes her eyes with a dreamy smile. The camera movement follows the direction of her action. Warm golden light, shallow depth of field, photorealistic, cinematic, vertical 9:16, no text, no logos. BOTTLE LOCK for both bottles. (ارفع صورتين كـ reference: A للإزازة اللي بتحطها، B للإزازة الجديدة.)
+
+R9 | رجوع بعد حلم Amouage Guidance 46 وأخذ Paco Rabanne Olympea Legend (حوالي 5 ث)
+The same young woman in the luxury perfume boutique slowly opens her eyes, a few golden particles and white jasmine petals floating around her. She smiles warmly holding a small square coral-orange glass perfume bottle with a beige rounded cap (Amouage Guidance 46, exactly as in reference photo A) close to her chest, then places it back on the shelf. She then walks to the large front window of the boutique where soft daylight streams in and picks from the window display and takes a round coral-pink glass perfume bottle with rose-gold winged shoulders (Paco Rabanne Olympea Legend, exactly as in reference photo B), sprays it on her wrist, lifts the wrist to her nose, inhales and slowly closes her eyes with a dreamy smile. The camera movement follows the direction of her action. Warm golden light, shallow depth of field, photorealistic, cinematic, vertical 9:16, no text, no logos. BOTTLE LOCK for both bottles. (ارفع صورتين كـ reference: A للإزازة اللي بتحطها، B للإزازة الجديدة.)
+
+S13 | بتفتح عينيها وبتبتسم (2.5 ث)
+Close-up of the same young woman back in the luxury perfume boutique, she slowly opens her eyes, golden particles and white jasmine petals still floating around her, she smiles warmly at the camera while holding a round coral-pink glass perfume bottle with rose-gold winged shoulders (Paco Rabanne Olympea Legend, exactly as the product reference photo) close to her chest. Soft warm cinematic light, shallow depth of field, photorealistic, vertical 9:16, no text, no logos. BOTTLE LOCK.
+
+ملحوظة: المقطع اللي بعتّه بعد الحلم الأول (البنت بتبتسم ماسكة إزازة) محتاج يتولّد تاني كـ R1 بإزازة Fame، لأن الإزازة اللي فيه عامة.
