@@ -88,9 +88,9 @@ def make_music_turkish(path, dur, drop, seed=7):
             d = ne * e_in
             if t + 0.05 >= drop: break
             d = min(d, drop - t)
-            add(ney(m, d + 0.05, rng=rng), t, 0.34, 0.34)
+            add(ney(m, d + 0.05, rng=rng), t, 0.52, 0.52)
             if ne >= 2:                                    # grace note
-                add(ney(m + 2 if m not in (66, 63) else m + 1, 0.07, rng=rng), t - 0.06, 0.18, 0.18)
+                add(ney(m + 2 if m not in (66, 63) else m + 1, 0.07, rng=rng), t - 0.06, 0.26, 0.26)
             t += d
         pi_ += 1
     for k in range(int(drop / 1.6) + 1):                   # saz drone tremolo D-A
@@ -114,13 +114,13 @@ def make_music_turkish(path, dur, drop, seed=7):
             ts = t0 + i * e
             if ts >= dur: break
             if i in pat:
-                add(darbuka(pat[i], rng), ts, 0.55 if pat[i] == "dum" else 0.33)
+                add(darbuka(pat[i], rng), ts, 0.62 if pat[i] == "dum" else 0.44)
             if i in (0, 4):
-                add(davul(rng), ts, 0.38)
+                add(davul(rng), ts, 0.45)
             if i in (1, 3, 5):
                 add(darbuka("ka", rng), ts + 0.0, 0.12)
             # saz ostinato (two strings, light pan)
-            add(ks(hz(OSTI[i] + 12), 0.34, bright=0.55, rng=rng), ts, 0.20, 0.14)
+            add(ks(hz(OSTI[i] + 12), 0.34, bright=0.55, rng=rng), ts, 0.27, 0.20)
             if i in (0, 3, 6):
                 add(ks(hz(50 if i != 3 else 57), 0.55, bright=0.5, rng=rng), ts, 0.22)
     # string pad + ney melody over the groove
@@ -128,16 +128,16 @@ def make_music_turkish(path, dur, drop, seed=7):
     total_bars = (dur - drop) / bar
     for b in range(0, int(total_bars) + 1):
         root = 50 if (b // 2) % 2 == 0 else 55
-        add(pad(root, bar * 1.15), drop + b * bar - 0.05, 0.075)
-        add(pad(root + 7, bar * 1.15), drop + b * bar - 0.05, 0.05)
+        add(pad(root, bar * 1.15), drop + b * bar - 0.05, 0.045)
+        add(pad(root + 7, bar * 1.15), drop + b * bar - 0.05, 0.03)
     t = drop
     while t < dur - 0.3:
         for (m, ne) in phr[k % 2]:
             d = ne * e
             if t >= dur - 0.2: break
-            add(ney(m + 12 * (1 if m < 66 else 0), d + 0.04, rng=rng, vel=1.0), t, 0.30, 0.30)
+            add(ney(m + 12 * (1 if m < 66 else 0), d + 0.04, rng=rng, vel=1.0), t, 0.50, 0.50)
             if ne >= 2:
-                add(ney(m + 12 * (1 if m < 66 else 0) + 2, 0.05, rng=rng), t - 0.045, 0.14, 0.14)
+                add(ney(m + 12 * (1 if m < 66 else 0) + 2, 0.05, rng=rng), t - 0.045, 0.22, 0.22)
             t += d
         k += 1
     out = np.stack([L, R], 1)[: int(SR * (dur + 0.5))]
