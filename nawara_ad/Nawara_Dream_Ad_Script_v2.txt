@@ -1,0 +1,162 @@
+NAWARA | إعلان "حلم العطر" | سيناريو وprompts المشاهد (النسخة 2)
+================================================================
+المقاس: طولي 9:16 (1080x1920) لتيك توك
+الطول المتوقع بعد المونتاج: حوالي 62 ثانية
+فكرة الإعلان: بنت لابسة محتشم بتدخل محل نوارة، بتتفرج على البرفانات، بتمسك برفان وترشه وتشمه وتغمض عينيها، وتحلم بمكان طبيعي. في كل حلم بتظهر نوتات برفان من الـ 10 بشكل درامي.
+الجديد في النسخة 2: كل ما حلم يخلص، البنت بتفتح عينيها وترجع المحل، وتدور على برفان جديد من مكان مختلف في المحل (يمين، شمال، قدام، ورا، فوق، تحت...)، ترشه وتشمه وتغمض عينيها وتدخل الحلم اللي بعده. في الآخر بتفتح عينيها مبتسمة، والإعلان بيقفل باسم Nawara.
+
+ترتيب المونتاج:
+S1 ← S2 ← S3 ← S4 ← D1 ← R1 ← D2 ← R2 ← D3 ← R3 ← D4 ← R4 ← D5 ← R5 ← D6 ← R6 ← D7 ← R7 ← D8 ← R8 ← D9 ← R9 ← D10 ← S13 ← الختام
+
+إزاي تشتغل بيه (الترتيب مهم عشان وش البنت يفضل واحد في كل المشاهد):
+1. ولّد صورة البنت الأول من البرومبت رقم 0 على أي أداة صور (Midjourney أو Nano Banana أو ChatGPT)، واختار أحسن صورة.
+2. استخدم الصورة دي كـ reference في كل مشهد فيه البنت (Image to Video) على أداة فيديو زي Kling أو Google Veo أو Hailuo أو Runway.
+3. كل مشهد 5 ثواني، طولي 9:16، ومن غير أي كلام أو لوجو جوه الفيديو.
+4. سمّي المقاطع: S1..S4 وD1..D10 وR1..R9 وS13.
+5. نفس المحل ونفس لبس البنت في كل مشاهد الرجوع (R)، والإضاءة دهبية دافية.
+
+ملحوظة: إزايز البرفانات مش لازم تتولد بالذكاء الاصطناعي، لأنه بيبوّظ شكلها وأسماءها. الإزايز الحقيقية بتتحط فوق المشاهد في المونتاج.
+
+----------------------------------------------------------------
+0) صورة البنت (Character reference image)
+----------------------------------------------------------------
+Prompt:
+Photorealistic portrait of a young Egyptian woman, around 25 years old, warm olive skin, soft natural makeup, dark brown eyes, gentle confident expression. Modest elegant outfit: loose long-sleeve knitted sweater in warm beige, long wide-leg cream trousers, simple gold stud earrings. Dark hair loosely tied back. Standing in a luxury perfume boutique with warm gold shelves and soft spotlights. Cinematic lighting, 85mm lens, shallow depth of field, natural skin texture, vertical 9:16, ultra realistic, no text, no logos.
+
+لو عايزها محجبة، زوّد على البرومبت ده:
+wearing an elegant soft beige hijab neatly wrapped, no hair visible
+
+----------------------------------------------------------------
+الجزء الأول: المحل (حوالي 9 ثواني)
+----------------------------------------------------------------
+S1 | دخول المحل (2.5 ث)
+Same young woman from the reference image walks slowly into a luxury perfume boutique, warm golden shelves full of perfume bottles on both sides, soft spotlights, polished floor reflections. Camera slowly dollies backward in front of her. She looks around with curiosity and a soft smile. Cinematic, photorealistic, warm tones, shallow depth of field, vertical 9:16, no text, no logos.
+
+S2 | بتتفرج على البرفانات (2 ث)
+Close-up, the same young woman walks along a golden perfume shelf, her fingertips gently glide past elegant glass bottles, bokeh lights in the background, her eyes scanning the bottles with wonder. Slow tracking shot from the side. Photorealistic, cinematic warm light, vertical 9:16, no text, no logos.
+
+S3 | بتمسك برفان وترشه (2.5 ث)
+Extreme close-up of the same woman's hand lifting an elegant glass perfume bottle from a gold shelf and spraying it onto her wrist, a fine glowing mist sparkles in the spotlight in slow motion. Shallow depth of field, cinematic macro shot, photorealistic, vertical 9:16, no text, no logos, bottle label not readable.
+
+S4 | بتشمه وتغمض عينيها (2 ث)
+Close-up portrait of the same young woman raising her wrist to her face, inhaling the scent, slowly closing her eyes with a peaceful dreamy smile, a soft golden glow and floating particles start to surround her, the boutique behind her softly blurs and fades into light. Slow push-in, dreamy cinematic lighting, photorealistic, vertical 9:16, no text, no logos.
+
+----------------------------------------------------------------
+الجزء التاني: الأحلام (10 أحلام، كل واحد حوالي 3.6 ثواني) + مشاهد الرجوع (9 مشاهد، كل واحد حوالي 1.7 ثانية)
+----------------------------------------------------------------
+كل حلم مكان طبيعي مبني على نوتات البرفان. فوق كل حلم بتتحط الإزازة الحقيقية واسم البرفان و3 نوتات بالعربي.
+بعد كل حلم (من D1 لـ D9) بييجي مشهد رجوع R بنفس رقمه. كل R بيبدأ بتلاشي أبيض من الحلم (البنت بتفتح عينيها)، وبيخلص بإنها بتشم البرفان وتغمض عينيها وتدخل الحلم اللي بعده.
+
+D1 | Paco Rabanne Fame
+النوتات: مانجا، برجموت، ياسمين، لبان، صندل، فانيليا
+اللي هيظهر على الشاشة: مانجا · ياسمين · فانيليا
+Prompt:
+Dreamlike golden tropical mango orchard at sunset, ripe mangoes fall in dramatic slow motion and burst into golden juice droplets, white jasmine blossoms swirl through the air, curls of frankincense smoke drift between sandalwood trees, warm vanilla-colored light rays. The same young woman in her beige modest outfit walks slowly through the orchard, eyes closed, smiling. Slow cinematic crane shot, photorealistic, magical atmosphere, vertical 9:16, no text, no logos.
+
+R1 | من الرف اللي على اليمين (بعد D1، قبل D2)
+Prompt:
+The same young woman in the luxury perfume boutique opens her eyes, a few golden particles still floating around her. She turns to the RIGHT, reaches out with her right hand and lifts a new elegant glass perfume bottle from a golden shelf on the right wall, raises it and sprays it on her wrist, then lifts the wrist to her nose, inhales and slowly closes her eyes with a dreamy smile. Camera tracks from the left side as she turns. Warm golden light, bokeh, photorealistic, cinematic, vertical 9:16, no text, no logos, bottle label not readable.
+
+D2 | Laverne Blue Elixir
+النوتات: برجموت، توابل، يوسفي، جلد، قرفة، زعفران، أخشاب، عنبر، مسك
+اللي هيظهر على الشاشة: زعفران · قرفة · عنبر
+Prompt:
+Dramatic deep-blue night in a majestic desert canyon under a starry sky, glowing amber light from below, threads of saffron and cinnamon sticks float weightlessly in the air in slow motion, mandarin slices drift and spin, warm spice dust sparkles like stars, rich leather-brown rock textures. Slow orbiting camera, moody cinematic lighting, deep blue and amber color palette, photorealistic, vertical 9:16, no text, no logos, no people.
+
+R2 | من الرف اللي على الشمال (بعد D2، قبل D3)
+Prompt:
+The same young woman in the luxury perfume boutique opens her eyes with a soft gasp, golden particles fading around her. She turns to the LEFT, reaches with her left hand toward a golden shelf on the left wall and picks a different perfume bottle, sprays it into the air in front of her in a fine glowing mist and walks through it, then lifts her wrist to her nose and closes her eyes with a smile. Camera tracks from the right side. Warm golden light, photorealistic, cinematic, vertical 9:16, no text, no logos, bottle label not readable.
+
+D3 | Laverne Sense Forever
+النوتات: خوخ، زهر البرتقال، كشمش أسود، فلفل وردي، توت، زنبق الوادي، ورد، كاكاو، مسك، فانيليا
+اللي هيظهر على الشاشة: خوخ · زهر البرتقال · ورد
+Prompt:
+Soft pastel dream garden at dawn, blush-pink and peach tones, ripe peaches and raspberries float in the air, orange blossom petals fall gently like snow, pink roses slowly bloom in time-lapse, delicate lily of the valley sways, a light cocoa-colored mist on the ground. The same young woman sits on a swing among the flowers, gentle breeze in her clothes, serene smile. Slow dolly-in, ethereal soft light, photorealistic, vertical 9:16, no text, no logos.
+
+R3 | من واجهة العرض في مقدمة المحل (بعد D3، قبل D4)
+Prompt:
+The same young woman in the luxury perfume boutique opens her eyes, standing in the middle of the shop. She walks toward the camera to a central glass display table at the FRONT of the boutique, lifts a perfume bottle from the table with both hands, admires it, sprays it on her wrist, brings it to her nose and slowly closes her eyes. Camera dollies backward in front of her. Warm golden light, shallow depth of field, photorealistic, cinematic, vertical 9:16, no text, no logos, bottle label not readable.
+
+D4 | Laverne Blue Bakhur
+النوتات: برجموت، شاي أسود، ميموزا، لمسة دخانية (بخور)
+اللي هيظهر على الشاشة: شاي أسود · ميموزا · بخور
+Prompt:
+Misty teal mountain tea plantation at dawn, layers of fog roll over green terraces, branches of bright yellow mimosa flowers in the foreground, thin ribbons of fragrant bakhoor smoke rise and twist dramatically in slow motion, dark tea leaves float on the wind, cool teal and gold light. Slow aerial push forward, cinematic, photorealistic, vertical 9:16, no text, no logos, no people.
+
+R4 | بترجع لورا المحل (بعد D4، قبل D5)
+Prompt:
+Shot from behind: the same young woman in the luxury perfume boutique opens her eyes, then turns around and walks BACK deeper into the long boutique toward a glowing golden wall of perfume shelves at the far end. She picks a bottle from the back wall, turns slightly to show her profile, sprays it on her wrist and inhales, closing her eyes. Camera follows her from behind, slowly pushing forward, then swings around to her profile. Warm golden light, long corridor perspective, photorealistic, cinematic, vertical 9:16, no text, no logos, bottle label not readable.
+
+D5 | Arabiyat Prestige Marwa
+النوتات: برجموت، ليمون، برتقال صقلي، زنجبيل، قرفة، نيرولي، أمبروكسان، خشب الجاياك، لبان، شاي أسود
+اللي هيظهر على الشاشة: ليمون · زنجبيل · نيرولي
+Prompt:
+Bright silver-blue Mediterranean citrus grove on a cliff above a sparkling sea, lemons and oranges split open in slow motion with splashes of juice catching the sunlight, white neroli blossoms drift in the breeze, fresh ginger roots and cinnamon sticks tumble through the air, crisp clean daylight. The same young woman stands at the cliff edge, her modest outfit moving in the wind, looking at the sea. Dynamic slow-motion cinematic shot, photorealistic, vertical 9:16, no text, no logos.
+
+R5 | من الرف العالي فوق (بعد D5، قبل D6)
+Prompt:
+The same young woman in the luxury perfume boutique opens her eyes and looks UP. She rises slightly on tiptoe and reaches up to a high golden shelf to take down an elegant perfume bottle, brings it close to her face, sprays it on her wrist and breathes in, eyes closing with a smile. Low-angle camera looking up at her, tilting up with her hand. Warm spotlights above, golden bokeh, photorealistic, cinematic, vertical 9:16, no text, no logos, bottle label not readable.
+
+D6 | Mugler Alien Eau Extraordinaire
+النوتات: نيرولي، برجموت بالشاي، زهرة التياري، عنبر أبيض، هليوتروب
+اللي هيظهر على الشاشة: نيرولي · زهرة التياري · عنبر أبيض
+Prompt:
+Ethereal golden sunrise over a calm tropical lagoon, white tiare flowers float on glowing water, soft white amber light radiates through the mist, neroli blossoms fall slowly, tiny golden particles rise from the water surface, mystical and luminous atmosphere. Slow glide over the water toward the sun, cinematic, photorealistic, vertical 9:16, no text, no logos, no people.
+
+R6 | من الرف الواطي تحت (بعد D6، قبل D7)
+Prompt:
+The same young woman in the luxury perfume boutique opens her eyes and gently crouches down in front of a LOW golden shelf near the floor, her hand picks up a perfume bottle from the bottom row, she stands back up holding it, sprays it on her wrist and inhales deeply, closing her eyes. Camera starts low at shelf level and tilts up with her as she rises. Warm golden light, polished floor reflections, photorealistic, cinematic, vertical 9:16, no text, no logos, bottle label not readable.
+
+D7 | Asdaaf Ameerat Al Arab Privé Rose
+النوتات: فراولة، عنب، برتقال، ورد، جاردينيا، زنبق، ياسمين، يلانج يلانج، صندل، تونكا، عنبر
+اللي هيظهر على الشاشة: فراولة · ورد · ياسمين
+Prompt:
+Romantic pink rose valley in golden afternoon light, strawberries and purple grapes drop in slow motion into a pool of pink water creating dramatic crown splashes, a storm of pink rose petals swirls toward the camera, white gardenias and jasmine bloom around. The same young woman twirls slowly among the falling petals, eyes closed, joyful. Slow-motion cinematic shot, soft pink palette, photorealistic, vertical 9:16, no text, no logos.
+
+R7 | من فاترينة زجاج (بعد D7، قبل D8)
+Prompt:
+The same young woman in the luxury perfume boutique opens her eyes in front of a tall glass display cabinet with golden frames. She slides open the glass door with one hand, takes out a perfume bottle, her reflection visible in the glass, then sprays the bottle onto her wrist and raises it to her nose, closing her eyes. Camera pushes in slowly, focus shifting between her reflection and her face. Warm golden light, photorealistic, cinematic, vertical 9:16, no text, no logos, bottle label not readable.
+
+D8 | Lattafa Ameerat Al Arab
+النوتات: برجموت، يوسفي، داڤانا، ياسمين، فراولة، بنفسج، خوخ أبيض، كراميل، باتشولي، صندل، تونكا، فانيليا
+اللي هيظهر على الشاشة: ياسمين · كراميل · فانيليا
+Prompt:
+Luxurious Arabian palace garden at dusk in deep crimson and gold, golden caramel slowly drizzles in thick glossy ribbons in slow motion, white jasmine and purple violets glow under hanging brass lanterns, white peaches on carved marble, warm vanilla haze. The same young woman walks through a carved archway, soft lantern light on her face. Slow cinematic tracking shot, rich warm lighting, photorealistic, vertical 9:16, no text, no logos.
+
+R8 | بتختار بين اتنين: يمين وبعدين شمال (بعد D8، قبل D9)
+Prompt:
+The same young woman in the luxury perfume boutique opens her eyes, holding a bottle in each hand: one taken from the right shelf, one from the left shelf. She smells the one in her right hand, tilts her head thinking, then smells the one in her left hand and smiles, choosing it, and closes her eyes. Over-the-shoulder camera that swings from right to left following her choice. Warm golden light, shallow depth of field, photorealistic, cinematic, vertical 9:16, no text, no logos, bottle labels not readable.
+
+D9 | Amouage Guidance 46
+النوتات: كمثرى، لبان، بندق، ماء ورد، فلفل وردي، لوز، زعفران، ورد، ياسمين، أوسمانثوس، صندل، عنبر، فانيليا
+اللي هيظهر على الشاشة: كمثرى · لبان · ماء ورد
+Prompt:
+Majestic Omani mountain oasis at golden hour, ancient frankincense trees release glowing smoke into the air, ripe pears and hazelnuts fall in slow motion, droplets of rose water hang suspended in the air and sparkle, apricot-colored osmanthus flowers and saffron threads drift on the wind, warm coral and gold light. Slow sweeping cinematic camera, photorealistic, vertical 9:16, no text, no logos, no people.
+
+R9 | من فاترينة الواجهة عند الشباك (بعد D9، قبل D10)
+Prompt:
+The same young woman in the luxury perfume boutique opens her eyes near the large front window of the boutique, soft daylight streaming in. She picks a perfume bottle from the window display, holds it up so the light passes through the glass and sparkles, sprays it on her wrist, then closes her eyes as the light washes over her face. Camera circles slowly around her. Bright golden-hour backlight, photorealistic, cinematic, vertical 9:16, no text, no logos, bottle label not readable.
+
+D10 | Paco Rabanne Olympéa Legend
+النوتات: برقوق مملح، فانيليا، تونكا، عنبر، زهر النخيل (البلح)، زهرة الزنجبيل
+اللي هيظهر على الشاشة: برقوق · فانيليا · زهر النخيل
+Prompt:
+Warm desert oasis with tall date palms at sunset, golden sand dunes and a turquoise pool, dark plums fall in slow motion and splash into the water, vanilla orchids and ginger flowers bloom, a salty sea breeze lifts sparkling sand into the golden light, warm amber glow. The same young woman walks barefoot along the water's edge at sunset, peaceful and radiant. Slow cinematic wide shot, photorealistic, vertical 9:16, no text, no logos.
+
+----------------------------------------------------------------
+الجزء التالت: الصحيان والختام (حوالي 5 ثواني)
+----------------------------------------------------------------
+S13 | بتفتح عينيها (2.5 ث)
+Close-up of the same young woman back in the luxury perfume boutique, she slowly opens her eyes, a few golden particles and flower petals still floating around her, she smiles warmly at the camera while holding an elegant perfume bottle close to her chest. Soft warm cinematic light, shallow depth of field, photorealistic, vertical 9:16, no text, no logos, bottle label not readable.
+
+الختام (بيتعمل في المونتاج، مش محتاج توليد):
+لوجو Nawara بيظهر بلمعة، وتحته "للطلب ابعتلنا رسالة على الصفحة" و "Nawara Bags & Fragrances".
+
+----------------------------------------------------------------
+ملخص مشاهد الرجوع (تنويع المكان والحركة)
+----------------------------------------------------------------
+R1 يمين | R2 شمال | R3 مقدمة المحل (ترابيزة العرض) | R4 ورا (عمق المحل) | R5 فوق (رف عالي)
+R6 تحت (رف واطي) | R7 فاترينة زجاج | R8 اختيار بين يمين وشمال | R9 الواجهة عند الشباك
+
+مصادر النوتات: صفحات Laverne وAmouage الرسمية، وNotino، وParfumo، وFraganty، وScento، وNST Perfume.
+ملحوظة: نوتات Sense Forever وOlympéa Legend وAlien Eau Extraordinaire من مواقع متخصصة مش من موقع الماركة، فممكن تختلف شوية.

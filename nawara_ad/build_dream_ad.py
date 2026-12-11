@@ -8,7 +8,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 U = "/root/.claude/uploads/c73aed51-6c00-5add-9e8d-c5a68654b1dc"
 IMGS = "/tmp/claude-0/s/426492720693/scratchpad/imgs"
-WORK = "/tmp/claude-0/s/426492720693/scratchpad/work3"
+WORK = "/tmp/claude-0/s/426492720693/scratchpad/work4"
 OUT = "/home/user/GL-TB-Analysis/nawara_ad"
 os.makedirs(WORK, exist_ok=True)
 W, H, FPS = 1080, 1920, 24
@@ -472,14 +472,46 @@ def make_music(path, dur, drop, bpm=104):
         w.writeframes((np.clip(out, -1, 1) * 32767).astype("<i2").tobytes())
 
 # ---------------------------------------------------------------- main
-RET_A = [(CLIP2, 0.5), (CLIP1, 4.2), (CLIP2, 6.0), (CLIP1, 5.6), (CLIP2, 8.0), (CLIP1, 2.5), (CLIP2, 2.5), (CLIP1, 6.6), (CLIP2, 4.5)]
-RET_B = [(CLIP3, 4.6), (CLIP4, 2.2), (CLIP3, 0.5), (CLIP4, 3.0), (CLIP3, 6.5), (CLIP4, 1.0), (CLIP3, 8.0), (CLIP4, 4.0), (CLIP3, 3.0)]
+# (clip, start, flip, zoom, anchor, reverse) ; anchor = where the zoom crop sits: c / t / b
+RET_SPEC = [
+    # R1 right shelf
+    ((CLIP2, 0.5, False, 1.00, "c", False), (CLIP3, 4.6, False, 1.00, "c", False)),
+    # R2 left shelf (mirrored)
+    ((CLIP2, 6.0, True, 1.00, "c", False), (CLIP3, 0.5, True, 1.00, "c", False)),
+    # R3 front display table (walks toward camera, punch-in)
+    ((CLIP1, 0.3, False, 1.22, "c", False), (CLIP4, 2.2, False, 1.00, "c", False)),
+    # R4 goes back into the shop (walk played backwards)
+    ((CLIP1, 0.3, False, 1.00, "c", True), (CLIP3, 6.5, True, 1.10, "c", False)),
+    # R5 high shelf (low-angle feel: crop top, mirrored)
+    ((CLIP1, 4.2, True, 1.25, "t", False), (CLIP4, 3.0, True, 1.00, "c", False)),
+    # R6 low shelf (crop bottom)
+    ((CLIP2, 8.0, False, 1.35, "b", False), (CLIP3, 8.0, False, 1.00, "c", False)),
+    # R7 glass cabinet (mirrored, closer)
+    ((CLIP2, 2.5, True, 1.20, "c", False), (CLIP4, 1.0, True, 1.10, "c", False)),
+    # R8 over the shoulder: right then left
+    ((CLIP1, 5.6, False, 1.10, "c", False), (CLIP3, 3.0, True, 1.00, "c", False)),
+    # R9 window (crop top, mirrored)
+    ((CLIP2, 4.5, True, 1.30, "t", False), (CLIP4, 4.0, False, 1.00, "c", False)),
+]
 RET_PART = 0.85
 
+def vary(gen, flip, zoom, anchor, rev):
+    frames = list(gen) if rev else gen
+    if rev:
+        frames = frames[::-1]
+    for f in frames:
+        if flip:
+            f = f.transpose(Image.FLIP_LEFT_RIGHT)
+        if zoom > 1.001:
+            big = f.resize((round(W * zoom), round(H * zoom)), Image.BICUBIC)
+            ox = (big.width - W) // 2
+            oy = {"c": (big.height - H) // 2, "t": 0, "b": big.height - H}[anchor]
+            f = big.crop((ox, oy, ox + W, oy + H))
+        yield f
+
 def return_frames(i):
-    a, b = RET_A[i], RET_B[i]
-    yield from clip_frames(a[0], a[1], RET_PART)
-    yield from clip_frames(b[0], b[1], RET_PART)
+    for (c, ss, fl, z, an, rv) in RET_SPEC[i]:
+        yield from vary(clip_frames(c, ss, RET_PART), fl, z, an, rv)
 
 def sparkles_fn():
     ps = Particles([("dot", (255, 226, 140), 34, 10, 26)], 99, up=True)
