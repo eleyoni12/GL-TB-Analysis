@@ -8,7 +8,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 U = "/root/.claude/uploads/c73aed51-6c00-5add-9e8d-c5a68654b1dc"
 IMGS = "/tmp/claude-0/s/426492720693/scratchpad/imgs"
-WORK = "/tmp/claude-0/s/426492720693/scratchpad/work2"
+WORK = "/tmp/claude-0/s/426492720693/scratchpad/work3"
 OUT = "/home/user/GL-TB-Analysis/nawara_ad"
 os.makedirs(WORK, exist_ok=True)
 W, H, FPS = 1080, 1920, 24
@@ -26,7 +26,7 @@ SERIF = "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf"
 SANS = "/usr/share/fonts/opentype/inter/Inter-Regular.otf"
 AR = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
-DREAM_SEC = 4.3
+DREAM_SEC = 3.6
 # idx, brand, name, 3 notes (from the script)
 DREAMS = [
     ("01", "Paco Rabanne", "Fame", ["مانجا", "ياسمين", "فانيليا"]),
@@ -472,6 +472,15 @@ def make_music(path, dur, drop, bpm=104):
         w.writeframes((np.clip(out, -1, 1) * 32767).astype("<i2").tobytes())
 
 # ---------------------------------------------------------------- main
+RET_A = [(CLIP2, 0.5), (CLIP1, 4.2), (CLIP2, 6.0), (CLIP1, 5.6), (CLIP2, 8.0), (CLIP1, 2.5), (CLIP2, 2.5), (CLIP1, 6.6), (CLIP2, 4.5)]
+RET_B = [(CLIP3, 4.6), (CLIP4, 2.2), (CLIP3, 0.5), (CLIP4, 3.0), (CLIP3, 6.5), (CLIP4, 1.0), (CLIP3, 8.0), (CLIP4, 4.0), (CLIP3, 3.0)]
+RET_PART = 0.85
+
+def return_frames(i):
+    a, b = RET_A[i], RET_B[i]
+    yield from clip_frames(a[0], a[1], RET_PART)
+    yield from clip_frames(b[0], b[1], RET_PART)
+
 def sparkles_fn():
     ps = Particles([("dot", (255, 226, 140), 34, 10, 26)], 99, up=True)
     def fn(frame, t):
@@ -496,9 +505,11 @@ def main():
     for idx, brand, name, notes in DREAMS:
         ov = Overlay(idx, brand, name, notes)
         if idx == "01":
-            src = clip_frames(CLIP5, 2.9, DREAM_SEC)
+            src = clip_frames(CLIP5, 3.0, DREAM_SEC)
         else:
             src = dream_frames(idx, DREAM_SEC)
+        if idx != "01":
+            seg(f"R{int(idx)}", return_frames(int(idx) - 2), RET_PART * 2)
         seg(f"D{int(idx)}", src, DREAM_SEC, ov.apply)
     seg("S13", clip_frames(CLIP1, 7.5, 2.5), 2.5, sparkles_fn())
     seg("end", logo_frames(4.4, cta=True), 4.4)
@@ -511,7 +522,7 @@ def main():
     d1_start = None
     for i in range(1, len(segs)):
         name, _, dur = segs[i]
-        tr, ov_ = trans.get(name, ("fadewhite", .4))
+        tr, ov_ = trans.get(name, ("fadewhite", .25 if (name[0] == "R" or name[0] == "D") else .35))
         off = acc - ov_
         if name == "D1": d1_start = off
         fc.append(f"[{vprev}][v{i}]xfade=transition={tr}:duration={ov_}:offset={off:.3f}[x{i}]")
@@ -525,7 +536,7 @@ def main():
     cmd += ["-i", music, "-filter_complex", ";".join(fc) + f";[{len(inputs)}:a]aecho=0.8:0.55:90|170:0.22|0.12,loudnorm=I=-15:TP=-1.5:LRA=9,atrim=0:{total:.2f}[a]",
             "-map", f"[{vprev}]", "-map", "[a]", "-c:v", "libx264", "-crf", "17", "-preset", "medium",
             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
-            f"{OUT}/Nawara_Dream_Ad_v1.mp4"]
+            f"{OUT}/Nawara_Dream_Ad_v2.mp4"]
     subprocess.run(cmd, check=True)
 
 main()
