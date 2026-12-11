@@ -1,0 +1,39 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:#f4f0e4}
+canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.abs{position:absolute;left:0;width:1080px;text-align:center}
+#title{top:1000px}
+#title .brand{font:400 30px 'Inter',sans-serif;letter-spacing:9px;text-transform:uppercase}
+#title .name{font:400 72px 'Liberation Serif',serif;margin-top:10px;white-space:nowrap}
+.pill{position:absolute;top:1250px;width:300px;height:340px;border-radius:46px;background:rgba(255,255,255,.92);box-shadow:0 14px 40px rgba(60,40,10,.35)}
+.pill img{position:absolute;left:55px;top:34px;width:190px;height:190px}
+.pill div{position:absolute;left:0;width:300px;top:232px;text-align:center;font:700 50px 'DejaVu Sans',sans-serif;color:#54422c;direction:rtl}
+#hook{top:560px;opacity:0}
+#hook .ttl{font:700 160px 'DejaVu Sans',sans-serif;color:#544c3a;direction:rtl;text-shadow:0 8px 30px rgba(120,90,30,.25)}
+#hook .line{height:5px;background:#c4a062;margin:24px auto 0;width:0}
+#hook .sub{font:700 62px 'DejaVu Sans',sans-serif;color:#b08c48;direction:rtl;margin-top:34px;opacity:0}
+#logo,#end{top:0;height:1920px;opacity:0}
+.lg{position:absolute;left:66px;width:948px;mix-blend-mode:multiply}
+.glint{position:absolute;left:66px;width:948px;mix-blend-mode:screen}
+#end .cta{position:absolute;top:1180px;left:0;width:1080px;text-align:center;font:700 58px 'DejaVu Sans',sans-serif;color:#544c3a;direction:rtl}
+#end .ln{position:absolute;top:1290px;left:480px;width:120px;height:3px;background:#c4a062}
+#end .lat{position:absolute;top:1328px;left:0;width:1080px;text-align:center;font:400 30px 'Inter',sans-serif;letter-spacing:8px;color:#544c3a}
+#veil{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#fffcf0;opacity:0;pointer-events:none}
+</style></head>
+<body>
+<div id="stage">
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <div id="title" class="abs"><div class="brand"></div><div class="name"></div></div>
+  <div id="notes"></div>
+  <div id="hook" class="abs"><div class="ttl">حلم العطر</div><div class="line"></div><div class="sub">10 عطور · 10 أحلام</div></div>
+  <div id="logo" class="abs"><img class="lg" src="assets/logo.png" style="top:700px"><div class="glint" id="lg1" style="top:700px;height:620px"></div></div>
+  <div id="end" class="abs"><img class="lg" src="assets/logo.png" style="top:540px"><div class="glint" id="lg2" style="top:540px;height:620px"></div>
+    <div class="cta">للطلب ابعتلنا رسالة على الصفحة</div><div class="ln"></div><div class="lat">NAWARA &nbsp;BAGS &amp; FRAGRANCES</div></div>
+  <div id="veil"></div>
+</div>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="main.js"></script>
+</body></html>
