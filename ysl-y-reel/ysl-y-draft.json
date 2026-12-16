@@ -1,0 +1,125 @@
+{
+ "line": "assaf",
+ "perfume": "YSL Y",
+ "beats": [
+  {
+   "kind": "photo",
+   "photo": "photos/slot1.jpg",
+   "shot": "hand",
+   "motion": "shake-settle",
+   "seconds": 2.5,
+   "textAt": "top",
+   "fx": [
+    "light-sweep"
+   ],
+   "in": "cut",
+   "lines": [
+    {
+     "t": "عايز ريحة تفرق معاك فعلاً؟",
+     "kind": "title"
+    }
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "photos/slot2.jpg",
+   "shot": "bottle",
+   "motion": "push-in",
+   "seconds": 2.2,
+   "textAt": "top",
+   "fx": [
+    "sparkle"
+   ],
+   "in": "flash",
+   "lines": [
+    {
+     "t": "YSL Y",
+     "kind": "name"
+    },
+    {
+     "t": "Eau de Parfum 100ml",
+     "kind": "sub"
+    }
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "photos/slot3.jpg",
+   "shot": "hand",
+   "motion": "shake-settle",
+   "seconds": 2.5,
+   "textAt": "top",
+   "fx": [
+    "sparkle"
+   ],
+   "in": "fade",
+   "lines": [
+    {
+     "t": "فوحان يشد من أول رشة",
+     "kind": "title"
+    }
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "photos/slot4.jpg",
+   "shot": "hand",
+   "motion": "still",
+   "seconds": 2.5,
+   "textAt": "top",
+   "fx": [],
+   "in": "slide-up",
+   "lines": [
+    {
+     "t": "ريحة رجالي للشغل والخروجات",
+     "kind": "title"
+    }
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "photos/slot5.jpg",
+   "shot": "bottle",
+   "motion": "rotate",
+   "seconds": 2.2,
+   "textAt": "top",
+   "fx": [
+    "light-sweep"
+   ],
+   "in": "fade",
+   "lines": [
+    {
+     "t": "متاح في إسكندرية",
+     "kind": "title"
+    },
+    {
+     "t": "والتوصيل سريع",
+     "kind": "sub"
+    }
+   ]
+  },
+  {
+   "kind": "photo",
+   "photo": "photos/slot6.jpg",
+   "shot": "hand",
+   "motion": "still",
+   "seconds": 1.2,
+   "textAt": "top",
+   "fx": [],
+   "in": "cut",
+   "lines": [
+    {
+     "t": "اطلب دلوقتي",
+     "kind": "title"
+    }
+   ]
+  }
+ ],
+ "endCard": {
+  "seconds": 1.5,
+  "lines": [
+   "للطلب ابعتلنا على الخاص",
+   "التوصيل لحد البيت"
+  ]
+ }
+}
